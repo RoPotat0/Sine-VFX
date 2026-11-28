@@ -181,12 +181,26 @@ except **Particle** is a chain built from segments of the RenderPart, so it shar
 
 ## Nesting
 
-Add the **Nested** addon for the on-spawn options. A part placed inside another emitter's
+Add the **Nested** addon to fire nested effects on events. A part placed inside another emitter's
 RenderPart template can itself be transformed into a
 nested 3D particle, so you can layer effects (a glowing core that also sheds sparks, for
 example). Nested `ParticleEmitter` / `Beam` / `Trail` / `Light` / `Sound`, and transformed
 [Lights](/light), [Highlights](/highlight) and [Decals](/decal), inside the template can also
 fire on spawn (see [Emittable objects](/emittable)).
+
+### Events
+
+Each event has its own action (**None**, **Emit**, **Enable** or **Emit + Enable**) and up to
+four **Fire** slots. Pick which nested effects that event fires. Leave the slots empty to fire
+all of them.
+
+| Event     | When it fires                                                                     |
+| --------- | --------------------------------------------------------------------------------- |
+| **Spawn** | When a particle spawns.                                                           |
+| **Hit**   | When a particle hits something. **First Hit** or **Every Hit**. Works without the Collision addon (it only detects, the particle passes through). |
+| **Death** | When a particle dies, at the spot it died.                                        |
+
+Nested [UI particles](/ui-particle) and [2D particles](/particle-2d) fire too.
 
 ### What fires and what you edit
 

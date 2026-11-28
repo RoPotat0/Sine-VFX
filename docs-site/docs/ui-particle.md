@@ -1,0 +1,53 @@
+# UI particle
+
+Select a **Frame** and run [Transform](/transform) to turn it into a **UI particle** emitter.
+It works like a [3D particle](/part), but it spawns UI elements on screen instead of parts.
+
+The Frame's look and children move into a hidden **RenderLabel** template, and the Frame itself
+goes see-through. Each particle is a copy of that RenderLabel.
+
+## Where particles go
+
+- If the Frame is inside a **ScreenGui**, **SurfaceGui** or **BillboardGui**, particles spawn next
+  to it there.
+- Otherwise they go into a ScreenGui called `DONT_REMOVE_SineVFXGUI`. Leave it in place.
+
+## Property groups
+
+Open the [Properties window](/properties).
+
+| Group          | What it does                                                                 |
+| -------------- | ---------------------------------------------------------------------------- |
+| **Appearance** | **Instance** (ImageLabel or TextLabel), size (scale and offset), squash, background colour and transparency. |
+| **Frame**      | The emitter Frame's own position, size, anchor point, rotation and ZIndex.   |
+| **Image**      | Image, colour, transparency, brightness, tiling and slicing. Shows for ImageLabel. |
+| **Text**       | Text, colour and transparency. Shows for TextLabel.                          |
+| **Emission**   | Speed, rotation, rotation speed, acceleration and emission direction.        |
+| **Placement**  | Position, offset and spread angle.                                           |
+| **Particles**  | **LockedToFrame** keeps particles moving with the Frame.                     |
+
+Add the **Shape** and **Flipbook** addons from the **Add** dropdown, like on a 3D particle.
+
+Changing **Instance** swaps the RenderLabel's class but keeps its children (UICorner, UIStroke
+and so on).
+
+### Brightness
+
+**Brightness** above 1 makes the image glow. If you own the image, SineVFX bakes the brightness
+into it (**EditableImage**). If not, it stacks copies of the image to fake the glow.
+
+## Tools
+
+[Emit](/emit), the Particle Counter, [Color](/color), the [Asset Library](/library) and the
+[batch tools](/overview) all work on UI particles. A UI particle inside a 3D particle's
+RenderPart (in a SurfaceGui or BillboardGui) fires with its [nested events](/part#nesting).
+
+## Preview and ship
+
+Preview in the [Emit window](/emit), plant the [runtime module](/module) and fire it with
+`VFX.emit(frame)`. See the [Runtime API](/api).
+
+## Related
+
+- [2D particle](/particle-2d) - Roblox's own 2D emitter.
+- [3D particle](/part) - the same idea in 3D.

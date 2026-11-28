@@ -13,8 +13,11 @@ Manage themes from the **Themes** section of [Settings](/settings).
 
 ## Theme Editor
 
-Edits apply live to every open window. **Apply** closes the editor, **Cancel** undoes your
-changes.
+The editor uses the same grid as [Properties](/properties): settings sit in foldable sections,
+starting with **Theme** (name and **Advanced**). Double-click a section bar to fold it.
+
+Edits apply live to every open window and animate in. **Apply** closes the editor, **Cancel**
+undoes your changes.
 
 The editor opens in **simple** mode: pick an **Accent**, **Background** and **Text** colour and
 SineVFX works out the rest. Accent also re-hues the Background and Text, so it changes everything.

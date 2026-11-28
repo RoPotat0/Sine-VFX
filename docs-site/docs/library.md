@@ -29,6 +29,11 @@ What happens depends on what's selected:
 Applying an **Impact Frame** with no Screen Effect selected inserts a new Screen Effect for you,
 ready to emit.
 
+## Presets
+
+Presets drop a ready-made effect at your selection. There are presets for
+[UI particles](/ui-particle) and [2D particles](/particle-2d) too.
+
 ## Your own assets
 
 Open **Asset Upload** to add your own assets. They show up under **My Assets** (and in

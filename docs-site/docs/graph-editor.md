@@ -26,6 +26,12 @@ Open it from any graph-capable channel in the [Properties window](/properties).
 A segment with zero-length handles is **linear**; give the handles length and it becomes a
 **curved** segment, sampled smoothly for playback.
 
+## Keypoint limit
+
+Roblox number sequences hold at most **20 keypoints**. Lots of curved points can need more than
+that, so the graph shows an indicator when you hit the limit. Remove points or straighten some
+segments to get back under it.
+
 ## Moving the view
 
 Hold **Space** and drag to pan.

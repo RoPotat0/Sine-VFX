@@ -35,6 +35,11 @@ top-right.
 - **Counter Pos** and **Counter Max** - where the Particle Counter sits on screen, and the count
   above which it reads `N+`.
 
+## Editing
+
+- **Auto Rename** - renames emitters for you when you transform or edit them. Turn it off to
+  keep your own names.
+
 ## Tooltips
 
 Turn hover tooltips on or off, and set the **Hover Delay** before one shows.
@@ -77,8 +82,10 @@ per-plugin settings store.
 SineVFX includes a handful of supporting windows that open contextually:
 
 - **Confirm / Notice** - confirmations and messages.
+- **Dropdowns** - always draw above every other window.
 - **Particle Counter** - keep an eye on particle counts while tuning performance.
-- **Trail Preview** - preview trail shapes.
+- **Trail Preview** - preview trail shapes. It moves the part around, not the attachments,
+  so your trail setup stays as it is.
 - **Update available** - tells you when a newer version is out, with **Later** and **Skip
   version** buttons.
 - **Color Wheel** and **Gradient editor** - open when you edit a colour or a colour sequence.
