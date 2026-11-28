@@ -66,7 +66,7 @@ export default defineConfig({
             { text: 'Transform', link: '/transform' },
             { text: '3D particle', link: '/part' },
             { text: 'Lightning', link: '/lightning' },
-            { text: 'UI particle', link: '/ui-particle' },
+            { text: 'UI particles & Grease Pencil', link: '/ui-particle' },
             { text: '2D particle', link: '/particle-2d' },
             { text: 'Trail', link: '/trail' },
             { text: 'Beam', link: '/beam' },
